@@ -1,0 +1,261 @@
+[dumpfile] "build/fft256.vcd"
+[timestart] 2505000
+[size] 1700 1300
+[pos] 0 0
+*-16.500000 2540000
+[sst_expanded] 0
+[signals_width] 300
+@200
+-
+-flow graph
+@2022
+^1 tb/words.txt
++{x[42]} tb_fft256.flow_x42[49:0]
+@2022
+^1 tb/words.txt
++{A[42]} tb_fft256.flow_A42[49:0]
+@2022
+^1 tb/words.txt
++{B[42]} tb_fft256.flow_B42[49:0]
+@2022
+^1 tb/words.txt
++{C[42]} tb_fft256.flow_C42[49:0]
+@2022
+^1 tb/words.txt
++{y[42]} tb_fft256.flow_y42[49:0]
+@200
+-
+-pipeline
+@2022
+^1 tb/words.txt
++{x} tb_fft256.r16_pipeline.x[49:0]
+@28
++{stage_1 work} tb_fft256.r16_pipeline.stage_1.work
+@2022
+^1 tb/words.txt
++{stage_1 y[2]} tb_fft256.pipe_y2[49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[0]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[1]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[1][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[2]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[2][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[3]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[3][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[4]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[4][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[5]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[5][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[6]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[6][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[7]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[7][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[8]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[8][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[9]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[9][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[10]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[10][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[11]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[11][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[12]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[12][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[13]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[13][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[14]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[14][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[2] place[15]} tb_fft256.r16_pipeline.stage_1.gate[2].hold.belt.\place[15][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[0]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[1]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[1][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[2]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[2][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[3]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[3][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[4]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[4][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[5]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[5][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[6]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[6][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[7]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[7][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[8]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[8][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[9]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[9][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[10]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[10][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[11]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[11][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[12]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[12][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[13]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[13][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[14]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[14][49:0]
+@2022
+^1 tb/words.txt
++{stage_1 gate[1] place[15]} tb_fft256.r16_pipeline.stage_1.gate[1].hold.belt.\place[15][49:0]
+@2022
+^1 tb/words.txt
++{C} tb_fft256.r16_pipeline.C[49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[15] place[0]} tb_fft256.r16_pipeline.stage_2.gate[15].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[14] place[0]} tb_fft256.r16_pipeline.stage_2.gate[14].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[13] place[0]} tb_fft256.r16_pipeline.stage_2.gate[13].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[12] place[0]} tb_fft256.r16_pipeline.stage_2.gate[12].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[11] place[0]} tb_fft256.r16_pipeline.stage_2.gate[11].hold.belt.\place[0][49:0]
+@28
++{stage_2 work} tb_fft256.r16_pipeline.stage_2.work
+@2022
+^1 tb/words.txt
++{stage_2 y[10]} tb_fft256.pipe_y10[49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[10] place[0]} tb_fft256.r16_pipeline.stage_2.gate[10].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[9] place[0]} tb_fft256.r16_pipeline.stage_2.gate[9].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[8] place[0]} tb_fft256.r16_pipeline.stage_2.gate[8].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[7] place[0]} tb_fft256.r16_pipeline.stage_2.gate[7].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[6] place[0]} tb_fft256.r16_pipeline.stage_2.gate[6].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[5] place[0]} tb_fft256.r16_pipeline.stage_2.gate[5].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[4] place[0]} tb_fft256.r16_pipeline.stage_2.gate[4].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[3] place[0]} tb_fft256.r16_pipeline.stage_2.gate[3].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[2] place[0]} tb_fft256.r16_pipeline.stage_2.gate[2].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{stage_2 gate[1] place[0]} tb_fft256.r16_pipeline.stage_2.gate[1].hold.belt.\place[0][49:0]
+@2022
+^1 tb/words.txt
++{out} tb_fft256.r16_pipeline.out[49:0]
+@200
+-
+-memory-based
+@2022
+^1 tb/words.txt
++{first} tb_fft256.r16_memory.first[49:0]
+@28
++{run} tb_fft256.r16_memory.run
+@28
++{stage} tb_fft256.r16_memory.stage
+@2022
+^1 tb/words.txt
++{x[2]} tb_fft256.memory_x2[49:0]
+@2022
+^1 tb/words.txt
++{C[2]} tb_fft256.memory_C2[49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[0]} tb_fft256.r16_memory.memory[12].ram.\word[0][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[1]} tb_fft256.r16_memory.memory[12].ram.\word[1][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[2]} tb_fft256.r16_memory.memory[12].ram.\word[2][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[3]} tb_fft256.r16_memory.memory[12].ram.\word[3][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[4]} tb_fft256.r16_memory.memory[12].ram.\word[4][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[5]} tb_fft256.r16_memory.memory[12].ram.\word[5][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[6]} tb_fft256.r16_memory.memory[12].ram.\word[6][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[7]} tb_fft256.r16_memory.memory[12].ram.\word[7][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[8]} tb_fft256.r16_memory.memory[12].ram.\word[8][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[9]} tb_fft256.r16_memory.memory[12].ram.\word[9][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[10]} tb_fft256.r16_memory.memory[12].ram.\word[10][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[11]} tb_fft256.r16_memory.memory[12].ram.\word[11][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[12]} tb_fft256.r16_memory.memory[12].ram.\word[12][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[13]} tb_fft256.r16_memory.memory[12].ram.\word[13][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[14]} tb_fft256.r16_memory.memory[12].ram.\word[14][49:0]
+@2022
+^1 tb/words.txt
++{memory[12] word[15]} tb_fft256.r16_memory.memory[12].ram.\word[15][49:0]
+@2022
+^1 tb/words.txt
++{x[10]} tb_fft256.memory_x10[49:0]
+@2022
+^1 tb/words.txt
++{C[10]} tb_fft256.memory_C10[49:0]
+@2022
+^1 tb/words.txt
++{out} tb_fft256.r16_memory.out[49:0]

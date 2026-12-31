@@ -1,0 +1,9 @@
+module,DSP48E1,LUT_logic,LUT_memory,flip_flops,CARRY4,tool
+fft256_r16_flow_graph,896,143333,0,0,47168,Yosys 0.33
+fft256_r16_pipeline,4,9725,750,767,2732,Yosys 0.33
+fft256_r16_pipeline_mdc,60,13472,1300,311,3085,Yosys 0.33
+fft256_r16_memory,60,14532,448,16,1751,Yosys 0.33
+fft256_r24_flow_graph,896,143322,0,0,47168,Yosys 0.33
+fft256_r24_pipeline,4,3869,500,167,630,Yosys 0.33
+fft256_r24_memory,60,14627,448,16,1751,Yosys 0.33
+fft256_r24_memory_1,4,2172,372,170,335,Yosys 0.33

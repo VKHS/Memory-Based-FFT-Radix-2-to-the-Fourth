@@ -1,0 +1,91 @@
+cff-version: 1.2.0
+message: "If you use the figures, films, models or Verilog code of this repository, please cite it as below."
+title: "Memory-based FFT in radix 2⁴: from the flow graph to the processor, clock by clock"
+type: software
+authors:
+  - family-names: "Khalili Sadaghiani"
+    given-names: "Abdolvahab"
+    orcid: "https://orcid.org/0000-0003-4870-2768"
+repository-code: "https://github.com/VKHS/Memory-Based-FFT-Radix-2-to-the-Fourth"
+license: MIT
+date-released: "2026-12-31"
+keywords:
+  - FFT
+  - radix 16
+  - radix 2^4
+  - memory-based FFT
+  - pipelined FFT
+  - R16SDF
+  - R16MDC
+  - R2^4SDF
+  - conflict-free addressing
+  - Verilog
+  - FPGA
+references:
+  - type: article
+    title: "High-performance power spectral/bispectral estimator for biomedical signal processing applications using novel memory-based FFT processor"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Forouzandeh", given-names: "Behjat"}
+    journal: "Integration, the VLSI Journal"
+    volume: "99"
+    start: "102241"
+    year: 2024
+    doi: "10.1016/j.vlsi.2024.102241"
+  - type: article
+    title: "Low complexity multiplierless Welch estimator based on memory-based FFT"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Sheikhaei", given-names: "Samad"}
+      - {family-names: "Forouzandeh", given-names: "Behjat"}
+    journal: "Journal of Circuits, Systems and Computers"
+    volume: "31"
+    issue: "15"
+    start: "2220003"
+    year: 2022
+    doi: "10.1142/S0218126622200031"
+  - type: article
+    title: "Hardware-efficient Bartlett spectral density estimator based on optimized R2^2FFT processor using CCSSI method"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Sheikhaei", given-names: "Samad"}
+    journal: "Journal of Circuits, Systems and Computers"
+    volume: "30"
+    issue: "2"
+    start: "2150023"
+    year: 2021
+    doi: "10.1142/S0218126621500237"
+  - type: conference-paper
+    title: "Hardware implementation of high speed Bartlett spectral density estimator based on R4MDC FFT"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Sheikhaei", given-names: "Samad"}
+    collection-title: "27th Iranian Conference on Electrical Engineering (ICEE)"
+    start: "1518"
+    end: "1522"
+    year: 2019
+    doi: "10.1109/IranianCEE.2019.8786645"
+  - type: article
+    title: "Novel low-power pipelined DCT processor for real-time IoT applications"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Forouzandeh", given-names: "Behjat"}
+    journal: "Journal of Real-Time Image Processing"
+    year: 2023
+    doi: "10.1007/s11554-023-01304-9"
+  - type: article
+    title: "Low-power hardware-efficient memory-based DCT processor"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Forouzandeh", given-names: "Behjat"}
+    journal: "Journal of Real-Time Image Processing"
+    year: 2022
+    doi: "10.1007/s11554-022-01243-x"
+  - type: conference-paper
+    title: "An optimized hardware design for high speed 2D-DCT processor based on modified Loeffler architecture"
+    authors:
+      - {family-names: "Khalili Sadaghiani", given-names: "AbdolVahab"}
+      - {family-names: "Ghanbari", given-names: "Mohammad"}
+    collection-title: "27th Iranian Conference on Electrical Engineering (ICEE)"
+    year: 2019
+    doi: "10.1109/IranianCEE.2019.8786608"
